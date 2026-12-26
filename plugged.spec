@@ -1,6 +1,6 @@
 %global app_id io.github.TriptoAfsin.Plugged
-%global upstream_commit 96c9ed5737ebc467678a73f073c1fb33f93d1b7a
-%global upstream_sha256 946728ca4b04fc5d7425a43dce20f816ad78eba1bb3fe6fa5b5f43fd8f7a5886
+%global upstream_commit 3e5989dee10ba9d7bdebed97182d95154357a339
+%global upstream_sha256 19d752fee6187243d2bd42a17a0162ad0bd4bdd5cdc5652d9d64a267b95d1ce5
 %if "%{?__isa_bits}" == "64"
 %global soname_suffix ()(64bit)
 %endif
@@ -11,7 +11,7 @@
 %endif
 
 Name:           plugged
-Version:        0.9.1
+Version:        0.9.3
 Release:        1%{?dist}
 Summary:        Inspect connected hardware and link speeds
 # Plugged and the Rust dependencies linked into the Linux binary.
@@ -148,5 +148,8 @@ appstreamcli validate --no-net %{buildroot}%{_datadir}/metainfo/%{app_id}.metain
 %{_datadir}/icons/hicolor/*/apps/%{app_id}.*
 
 %changelog
+* Sat Dec 26 2026 Greg Procunier <49077358+gprocunier@users.noreply.github.com> - 0.9.3-1
+- Update to upstream v0.9.3
+
 * Fri Dec 25 2026 Plugged Fedora Packaging <noreply@local.invalid> - 0.9.1-1
 - Build Plugged from locked Rust sources for Fedora and Enterprise Linux
