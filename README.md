@@ -6,7 +6,8 @@ targets Fedora 44 and 45, CentOS Stream 10, EPEL 10, and RHEL 10 with EPEL on x8
 
 ## Install and run
 
-On Enterprise Linux, enable EPEL before installing. With the DNF COPR plugin installed, run:
+With the DNF COPR plugin installed, enable the repo and install Plugged. On
+Fedora, DNF selects the chroot for the installed release.
 
 ```bash
 sudo dnf copr enable greg-at-redhat/plugged
@@ -14,6 +15,11 @@ sudo dnf install plugged
 plugged --version
 plugged
 ```
+
+On CentOS Stream 10, append `centos-stream-10-x86_64` to the `dnf copr enable`
+command to select the Stream build. With EPEL enabled, use
+`rhel+epel-10-x86_64` for the build targeting RHEL 10 or
+`epel-10-x86_64` for the EPEL 10 build.
 
 ## Release builds
 
