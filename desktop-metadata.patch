@@ -1,0 +1,24 @@
+diff --git a/packaging/linux/io.github.TriptoAfsin.Plugged.desktop b/packaging/linux/io.github.TriptoAfsin.Plugged.desktop
+--- a/packaging/linux/io.github.TriptoAfsin.Plugged.desktop
++++ b/packaging/linux/io.github.TriptoAfsin.Plugged.desktop
+@@ -6,7 +6,7 @@ Comment=See what's plugged in, how it's connected, and whether it runs at full speed
+ Exec=plugged
+ Icon=io.github.TriptoAfsin.Plugged
+ Terminal=false
+-Categories=System;Monitor;Settings;HardwareSettings;
++Categories=System;Monitor;
+ Keywords=usb;pcie;nvme;ssd;bluetooth;ram;memory;device;hardware;speed;cable;port;
+ StartupWMClass=io.github.TriptoAfsin.Plugged
+ X-GNOME-SingleWindow=true
+diff --git a/packaging/linux/io.github.TriptoAfsin.Plugged.metainfo.xml b/packaging/linux/io.github.TriptoAfsin.Plugged.metainfo.xml
+--- a/packaging/linux/io.github.TriptoAfsin.Plugged.metainfo.xml
++++ b/packaging/linux/io.github.TriptoAfsin.Plugged.metainfo.xml
+@@ -7,7 +7,7 @@
+   <project_license>AGPL-3.0-or-later</project_license>
+   <name>Plugged</name>
+   <summary>See what's plugged in and whether it runs at full speed</summary>
+-  <developer id="io.github.TriptoAfsin">
++  <developer id="io.github.triptoafsin">
+     <name>Plugged contributors</name>
+   </developer>
+   <description>
