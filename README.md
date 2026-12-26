@@ -21,8 +21,12 @@ GitHub Actions checks upstream's latest stable release every six hours. It updat
 `plugged.spec` with the release version, commit, and archive checksum, then pushes
 a `plugged-VERSION` tag. COPR's GitHub tag-creation webhook builds the tagged
 revision. The workflow leaves existing release tags in place and makes an
-occasional maintenance commit to keep scheduled checks active. The GitHub repo
-only holds packaging and automation, with the COPR API credential on Eternity.
+occasional maintenance commit to keep scheduled checks active. GitHub Actions
+uses its repository token to publish tags. The webhook is scoped to the Plugged
+COPR project.
+
+To retry a failed build of an existing tag, use **Rebuild** on that build's COPR
+page. Running the GitHub workflow again checks for a newer upstream release.
 
 ## Local build and test
 
