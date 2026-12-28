@@ -1,6 +1,6 @@
 %global app_id io.github.TriptoAfsin.Plugged
-%global upstream_commit ebb5512bc4ca2b0b844a870eb188c9b823ac83c0
-%global upstream_sha256 098574e475bf844158a40ceab3c1bf5f99858635c72f0fbb66c075d4d12b7a9d
+%global upstream_commit 3ebbde17e34b08119496a4fc4cb415478262715b
+%global upstream_sha256 2a1b3756352e0dbabc5b3a2e29773b50064c9c3c9c1dfc500e3ad6b0e958bcbb
 %if "%{?__isa_bits}" == "64"
 %global soname_suffix ()(64bit)
 %endif
@@ -11,7 +11,7 @@
 %endif
 
 Name:           plugged
-Version:        0.9.6
+Version:        0.9.7
 Release:        1%{?dist}
 Summary:        Inspect connected hardware and link speeds
 # Plugged and the Rust dependencies linked into the Linux binary.
@@ -148,6 +148,9 @@ appstreamcli validate --no-net %{buildroot}%{_datadir}/metainfo/%{app_id}.metain
 %{_datadir}/icons/hicolor/*/apps/%{app_id}.*
 
 %changelog
+* Mon Dec 28 2026 Greg Procunier <49077358+gprocunier@users.noreply.github.com> - 0.9.7-1
+- Update to upstream v0.9.7
+
 * Sun Dec 27 2026 Greg Procunier <49077358+gprocunier@users.noreply.github.com> - 0.9.6-1
 - Update to upstream v0.9.6
 
